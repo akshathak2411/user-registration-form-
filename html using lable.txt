@@ -1,0 +1,14 @@
+<html>
+<head>
+<body>
+<form>
+<lable>name:</lable>
+<input type ="test"> <br>
+<lable> class : </lable>
+<input type ="test"> <br>
+<lable mail : </lable>
+<input type ="test"> <br>
+<button>submit</button>
+</form>
+</body>
+</html>
